@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://jt6uqxctm4g"]
+
+[ext_resource type="PackedScene" uid="uid://blres2hfuk7i2" path="res://mininal road.blend" id="1_8tqye"]
+
+[node name="mininal road" unique_id=1529810643 instance=ExtResource("1_8tqye")]
